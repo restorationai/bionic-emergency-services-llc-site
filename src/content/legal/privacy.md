@@ -36,6 +36,14 @@ We may also share information if required by law, such as in response to a valid
 
 We keep contact form submissions and project-related records for as long as reasonably necessary to complete the work, support any related insurance claim, and meet our own recordkeeping and legal obligations. After that, we remove or archive records that are no longer needed.
 
+## Text Messaging and Mobile Information
+
+BIONIC Emergency Services LLC sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from BIONIC Emergency Services LLC. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (713) 338-2424. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. BIONIC Emergency Services LLC collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Your Rights
 
 If you're a California resident, the California Consumer Privacy Act (CCPA) gives you the right to ask what personal information we hold about you, request that it be deleted, and opt out of any sale of personal information (we don't sell personal information, so there's nothing to opt out of). Because BIONIC Emergency Services LLC operates only in the United States and does not target or process data from visitors in the European Union, GDPR generally does not apply to us, but we're happy to honor reasonable requests about your data regardless of where you live.
