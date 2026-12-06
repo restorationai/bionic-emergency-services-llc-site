@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact BIONIC Emergency Services | 24/7 Restoration in Houston"
-h1: "Contact BIONIC Emergency Services"
+h1: "Contact BIONIC Emergency Services - 24/7 Emergency Water & Fire Damage Restoration"
 meta_description: "Call (713) 338-2424 for 24/7 emergency restoration in Houston and surrounding areas. Free evaluations. Direct insurance billing."
 primary_keyword: "bionic emergency services llc contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]
