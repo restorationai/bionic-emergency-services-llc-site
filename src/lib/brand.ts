@@ -76,7 +76,7 @@ export const brand = {
   imagesBase: "https://images.bionic24365.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-YB4F2Q73YX",
   clarityProjectId: "zkt1o80a8u",
   logoUrl: "/images/logo.jpg",
   licenseNumbers: [] as string[],
