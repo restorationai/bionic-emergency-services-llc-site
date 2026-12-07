@@ -30,7 +30,7 @@ Water mitigation is the emergency phase: stopping active water, extracting what'
 
 A mitigation crew's job ends when the structure reads dry on a moisture meter and the drying equipment comes out. Some companies hand the rebuild to a general contractor at that point; others, like BIONIC, carry the job from the first extraction through the final repair so you're not managing two separate contracts and two separate timelines.
 
-This distinction matters for your insurance claim, too. Most policies treat mitigation as a covered, time-sensitive step that protects the rest of the claim, under the policyholder's standard duty to prevent further loss. The rebuild portion is a separate line item your adjuster will scope once drying is complete and documented.
+This distinction matters for your insurance claim, too. For sudden, accidental water damage from inside the home, like that dishwasher supply line failure, most policies treat mitigation as a covered, time-sensitive step that protects the rest of the claim, under the policyholder's standard duty to prevent further loss. Storm drain backup, groundwater, and surface water intrusion, like the overnight flooding in that Meyerland slab home, usually need a separate flood policy or endorsement instead. The rebuild portion is a separate line item your adjuster will scope once drying is complete and documented.
 
 ![Job site photo from BIONIC Emergency Services](https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1790106596226/job-photos/posted/gbp-AF1QipPDbqAeqIVfxOcGRQvs6T-XmWAxh0n6TkTHrUnk.jpg)
 
@@ -69,7 +69,7 @@ Before you sign anything, ask these five questions and compare the answers again
 - **Are your technicians IICRC trained, and in what?** Ask specifically for Water Damage Restoration (WRT) or Applied Structural Drying (ASD) training, not a generic "yes, we're certified."
 - **Will I get a written moisture log, not just a verbal "it's dry"?** This is what your adjuster will want to see.
 - **Do you separate mitigation from the rebuild, and can you do both, or do I need a second contractor?**
-- **Are you insured, and can you confirm that in writing?** BIONIC operates as a insured company serving Houston since 2011.
+- **Are you insured, and can you confirm that in writing?** BIONIC operates as an insured company serving Houston since 2011.
 - **Is someone answering the phone right now, 24/7, or am I waiting until Monday?**
 
 A company with real answers to all five, backed by a visible Google rating and review history (BIONIC holds a 4.9 rating across 157 reviews as of this writing) is worth the call.
