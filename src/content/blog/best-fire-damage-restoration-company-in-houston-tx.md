@@ -26,11 +26,11 @@ If your home or business in Houston just survived a fire and you're trying to fi
 
 ## 1. BIONIC Emergency Services
 
-BIONIC Emergency Services has operated in the Houston area since 2011 and answers fire damage calls around the clock, every day of the year. The company is insured, and its field technicians carry IICRC Water Damage Restoration Technician (WRT) and Applied Structural Drying (ASD) certifications, with crews trained to the [ANSI/IICRC S700 Standard for Professional Fire and Smoke Damage Restoration](https://iicrc.org/s700/) on every loss.
+BIONIC Emergency Services has operated in the Houston area since 2011 and answers fire damage calls around the clock, every day of the year. The company is insured, and its field technicians carry IICRC Water Damage Restoration Technician (WRT) and Applied Structural Drying (ASD) certifications.
 
 BIONIC's Houston crews work fire losses from The Heights down through Meyerland and across to River Oaks and Montrose, and they know which older slab homes near Buffalo Bayou tend to need extra attention to smoke penetration in wall cavities. Beyond fire and smoke cleanup, BIONIC also handles [contents restoration and secure storage](/services/fire-damage-restoration/) for items pulled from the structure during repairs, so a family isn't juggling a second vendor mid-claim.
 
-At 4.9 stars across 158 reviews, BIONIC currently holds the highest review volume paired with the highest rating of any company on this list. See the full breakdown of what a fire restoration job actually involves on our [fire damage restoration process page](/blog/fire-damage-restoration-process/), or read [who to call after a house fire in Houston](/blog/who-to-call-after-a-house-fire-houston-tx/) for the order of calls that protects both your family and your claim.
+At 4.9 stars across 158 reviews, BIONIC is tied for the highest rating on this list. See the full breakdown of what a fire restoration job actually involves on our [fire damage restoration process page](/blog/fire-damage-restoration-process/), or read [who to call after a house fire in Houston](/blog/who-to-call-after-a-house-fire-houston-tx/) for the order of calls that protects both your family and your claim.
 
 ![Job site photo from BIONIC Emergency Services](https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1790106596226/job-photos/posted/gbp-AF1QipMSP5T51_VJeGUe_DKzjf-Ds14Eadgt6m88FpO5.jpg)
 
