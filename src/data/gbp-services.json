@@ -1,13 +1,22 @@
 {
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup"
+    "Basement Flood Cleanup",
+    "Flooded Basement Cleanup"
   ],
   "burst-pipe-repair": [
     "Broken, Frozen, & Burst Pipe Repair"
   ],
   "emergency-water-removal": [
+    "Carpet Water Extraction",
+    "Flood Water Removal",
     "Standing Water Removal",
     "Water Extraction"
+  ],
+  "flood-damage-restoration": [
+    "Flood Restoration"
+  ],
+  "general-contracting": [
+    "General Construction"
   ],
   "large-loss-response": [
     "Large Loss Restoration"
@@ -19,13 +28,18 @@
   ],
   "sewage-cleanup": [
     "Basement Sewage Cleanup",
-    "Category 3 Water Cleanup"
+    "Category 3 Water Cleanup",
+    "Sewage Backup Cleanup"
   ],
   "smoke-damage-restoration": [
+    "Smoke Odor Removal",
     "Soot Removal"
   ],
   "storm-damage-restoration": [
-    "Hurricane Damage Restoration"
+    "Hurricane Damage Restoration",
+    "Roof Leaks",
+    "Storm & Wind Damage Restoration",
+    "Wind Damage Repair"
   ],
   "water-damage-restoration": [
     "Water Mitigation",
