@@ -331,9 +331,21 @@
   "modified": "2026-12-06",
   "published": "2026-10-07"
  },
+ "/service-areas/cypress-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/cypress-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-07"
+ },
+ "/service-areas/cypress-tx/sewage-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cypress-tx/water-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/cypress-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -563,6 +575,10 @@
   "modified": "2026-12-06",
   "published": "2026-10-07"
  },
+ "/service-areas/kingwood-tx/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/kingwood-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-07"
@@ -574,6 +590,10 @@
  "/service-areas/la-porte-tx/commercial-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-07"
+ },
+ "/service-areas/la-porte-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/la-porte-tx/smoke-damage-restoration/": {
   "modified": "2026-12-06",
@@ -611,6 +631,10 @@
   "modified": "2026-12-06",
   "published": "2026-10-07"
  },
+ "/service-areas/magnolia-tx/water-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/magnolia-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-07"
@@ -635,6 +659,10 @@
   "modified": "2026-12-06",
   "published": "2026-10-02"
  },
+ "/service-areas/missouri-city-tx/water-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/missouri-city-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
@@ -650,6 +678,10 @@
  "/service-areas/montgomery-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-07"
+ },
+ "/service-areas/montgomery-tx/water-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/montgomery-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -683,6 +715,10 @@
   "modified": "2026-12-06",
   "published": "2026-10-02"
  },
+ "/service-areas/pasadena-tx/water-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/pasadena-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
@@ -707,6 +743,10 @@
   "modified": "2026-12-06",
   "published": "2026-10-02"
  },
+ "/service-areas/pearland-tx/water-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/pearland-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
@@ -730,6 +770,10 @@
  "/service-areas/richmond-tx/commercial-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-10-07"
+ },
+ "/service-areas/richmond-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/richmond-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
