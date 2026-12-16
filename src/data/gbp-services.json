@@ -39,7 +39,9 @@
     "Emergency Board Up",
     "Emergency Tarping",
     "Hurricane Damage Restoration",
-    "Roof Leaks"
+    "Roof Leaks",
+    "Storm & Wind Damage Restoration",
+    "Wind Damage Repair"
   ],
   "water-damage-restoration": [
     "Water Mitigation",
