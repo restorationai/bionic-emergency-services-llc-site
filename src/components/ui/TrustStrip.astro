@@ -36,7 +36,12 @@ const defaultBadges: string[] = [
           ? ["Free Evaluations"] : []),
         ...certBadges,
       ];
-const badges: string[] = [...(brand.trustBadges || [])];
+// AWARDS LEAD (Santino 2026-09-27): a named award is the strongest trust +
+// AI-citation signal we can show; it always takes the first slot, as its
+// kind-correct short badge (11-01: "Voted Best 2024" only for a real poll).
+const awardBadges: string[] = ((brand as { awards?: { name: string; year?: string | number; badge?: string }[] }).awards || [])
+  .slice(0, 1).map((a) => (a as { badge?: string }).badge || `${a.name}${a.year && !String(a.name).includes(String(a.year)) ? ` ${a.year}` : ""}`);
+const badges: string[] = [...awardBadges, ...(brand.trustBadges || [])];
 for (const d of defaultBadges) {
   if (badges.length >= 4) break;
   // containment dedupe: "Locally Owned" must not ride next to the
@@ -48,6 +53,7 @@ for (const d of defaultBadges) {
 function iconFor(label: string) {
   const t = label.toLowerCase();
   if (t.includes("accredit") || /\bbbb\b/.test(t)) return BadgeCheck;
+  if (t.includes("winner") || t.includes("best of") || t.includes("voted") || t.includes("top rated") || t.includes("fave")) return Award;
   if (t.includes("star") || t.includes("rated")) return Star;
   if (t.includes("guarantee") || t.includes("award") || t.includes("voted") || t.includes("#1")) return Award;
   if (t.includes("year") || t.includes("since") || t.includes("est.") || t.includes("24") || t.includes("emergency")) return Clock;
