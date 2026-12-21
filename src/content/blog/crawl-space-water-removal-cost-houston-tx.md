@@ -20,7 +20,7 @@ services: ["water-damage-restoration", "water-cleanup", "sewage-cleanup"]
 rendered: true
 author: "Shane Dodson"
 ---
-If you just opened the crawl space access panel on your pier-and-beam home in the Heights or Montrose and found standing water, you want a straight answer before you call anyone. In the Houston area, crawl space water removal typically costs $400 to $900 for a minor moisture check with no standing water, and $1,500 to $6,000 for a full extraction-and-drying job. The spread depends on how deep the water is, how hard the crawl space is to access, and whether the water came from a clean source or something worse.
+If you just opened the crawl space access panel on your pier-and-beam home in the Heights or Montrose and found standing water, you want a straight answer before you call anyone. In the Houston area, crawl space water removal typically costs $400 to $900 for a minor moisture check with no standing water, and $1,200 to $6,000 for a full extraction-and-drying job. The spread depends on how deep the water is, how hard the crawl space is to access, and whether the water came from a clean source or something worse.
 
 ## How much does crawl space water removal cost in Houston?
 
