@@ -6,6 +6,10 @@
   "burst-pipe-repair": [
     "Broken, Frozen, & Burst Pipe Repair"
   ],
+  "contents-restoration-storage": [
+    "Contents Pack-back",
+    "Contents Pack-out & Storage"
+  ],
   "emergency-water-removal": [
     "Carpet Water Extraction",
     "Flood Water Removal",
@@ -17,6 +21,9 @@
   ],
   "general-contracting": [
     "General Construction"
+  ],
+  "industrial-restoration": [
+    "Large Loss & Industrial Restoration"
   ],
   "large-loss-response": [
     "Large Loss Restoration"
@@ -33,6 +40,7 @@
   ],
   "smoke-damage-restoration": [
     "Smoke Odor Removal",
+    "Soot Cleanup",
     "Soot Removal"
   ],
   "storm-damage-restoration": [
@@ -41,15 +49,18 @@
     "Emergency Tarping",
     "Hurricane Damage Restoration",
     "Roof Leaks",
+    "Storm & Hurricane Damage Cleanup",
     "Storm & Wind Damage Restoration",
     "Wind Damage Repair"
   ],
   "water-damage-restoration": [
+    "Moisture Mapping & Job Photos",
     "Structural Drying & Dehumidification",
     "Water Mitigation",
     "Wet Carpet Drying"
   ],
   "water-heater-flood-cleanup": [
-    "Appliance Leak Cleanup"
+    "Appliance Leak Cleanup",
+    "Water Heater Leak Cleanup"
   ]
 }
