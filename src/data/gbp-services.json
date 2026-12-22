@@ -37,6 +37,7 @@
   ],
   "storm-damage-restoration": [
     "Emergency Board Up",
+    "Emergency Board-up & Roof Tarping",
     "Emergency Tarping",
     "Hurricane Damage Restoration",
     "Roof Leaks",
@@ -44,6 +45,7 @@
     "Wind Damage Repair"
   ],
   "water-damage-restoration": [
+    "Structural Drying & Dehumidification",
     "Water Mitigation",
     "Wet Carpet Drying"
   ],
